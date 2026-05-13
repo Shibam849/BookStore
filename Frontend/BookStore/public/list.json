@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Mystery Book",
+    "title": "The Hidden Secret",
+    "author": "Emily Carter",
+    "price": 12.99,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=1"
+  },
+  {
+    "id": 2,
+    "name": "Adventure Book",
+    "title": "Journey Beyond Hills",
+    "author": "Michael Stone",
+    "price": 15.49,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=2"
+  },
+  {
+    "id": 3,
+    "name": "Fantasy Book",
+    "title": "Dragon Kingdom",
+    "author": "Sophia Lee",
+    "price": 18.99,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=3"
+  },
+  {
+    "id": 4,
+    "name": "Science Book",
+    "title": "Future of Space",
+    "author": "Daniel White",
+    "price": 20.5,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=4"
+  },
+  {
+    "id": 5,
+    "name": "History Book",
+    "title": "Ancient Civilizations",
+    "author": "Olivia Brown",
+    "price": 13.75,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=5"
+  },
+  {
+    "id": 6,
+    "name": "Romance Book",
+    "title": "Love in Paris",
+    "author": "Emma Wilson",
+    "price": 11.99,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=6"
+  },
+  {
+    "id": 7,
+    "name": "Horror Book",
+    "title": "Nightmare House",
+    "author": "James Walker",
+    "price": 14.25,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=7"
+  },
+  {
+    "id": 8,
+    "name": "Biography Book",
+    "title": "Life of a Genius",
+    "author": "Henry Adams",
+    "price": 17.4,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=8"
+  },
+  {
+    "id": 9,
+    "name": "Poetry Book",
+    "title": "Whispers of Nature",
+    "author": "Grace Miller",
+    "price": 9.99,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=9"
+  },
+  {
+    "id": 10,
+    "name": "Cooking Book",
+    "title": "Master Chef Recipes",
+    "author": "Isabella Clark",
+    "price": 16.8,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=10"
+  },
+  {
+    "id": 11,
+    "name": "Thriller Book",
+    "title": "The Final Clue",
+    "author": "Nathan Scott",
+    "price": 13.2,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=11"
+  },
+  {
+    "id": 12,
+    "name": "Education Book",
+    "title": "Learning React",
+    "author": "David King",
+    "price": 24.99,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=12"
+  },
+  {
+    "id": 13,
+    "name": "Programming Book",
+    "title": "JavaScript Mastery",
+    "author": "Liam Harris",
+    "price": 29.99,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=13"
+  },
+  {
+    "id": 14,
+    "name": "Travel Book",
+    "title": "Exploring Europe",
+    "author": "Charlotte Young",
+    "price": 18.45,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=14"
+  },
+  {
+    "id": 15,
+    "name": "Business Book",
+    "title": "Startup Secrets",
+    "author": "Ethan Hall",
+    "price": 22.15,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=15"
+  },
+  {
+    "id": 16,
+    "name": "Psychology Book",
+    "title": "Mind and Thoughts",
+    "author": "Ava Green",
+    "price": 19.95,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=16"
+  },
+  {
+    "id": 17,
+    "name": "Comic Book",
+    "title": "Hero Returns",
+    "author": "Benjamin Lewis",
+    "price": 8.99,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=17"
+  },
+  {
+    "id": 18,
+    "name": "Kids Book",
+    "title": "Adventures of Tim",
+    "author": "Mia Robinson",
+    "price": 7.49,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=18"
+  },
+  {
+    "id": 19,
+    "name": "Health Book",
+    "title": "Healthy Living Guide",
+    "author": "Lucas Allen",
+    "price": 14.99,
+    "category": "free",
+    "image": "https://picsum.photos/200/300?random=19"
+  },
+  {
+    "id": 20,
+    "name": "Technology Book",
+    "title": "AI Revolution",
+    "author": "Harper Wright",
+    "price": 27.5,
+    "category": "paid",
+    "image": "https://picsum.photos/200/300?random=20"
+  }
+]
